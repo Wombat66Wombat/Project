@@ -3,4 +3,3 @@ dist
 *.log
 .DS_Store
 public/ort
-family-kitchen/kitchen_data.json*
